@@ -107,4 +107,14 @@ And produces the following output for various versions of KSP (tested with Japan
   et.c.t   パイロット
   gd.ec.tn   Pilot
   gd.ec.tnnt Pilot
+
+[DEBUG] Trait Variables in 1.7.0.2483 (WindowsPlayer x64): 
+  pcm.t    Pilot
+  pcm.glt  パイロット
+  et.tn    パイロット
+  et.t     パイロット
+  et.c.n   Pilot
+  et.c.t   パイロット
+  gd.ec.tn   Pilot
+  gd.ec.tnnt Pilot
 ```
