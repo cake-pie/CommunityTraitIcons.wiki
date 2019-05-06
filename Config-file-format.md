@@ -49,4 +49,4 @@ examples:
   - `1.0,0.0,1.0,1` is hot fuschia
 - `icon` specifies the [`GameDatabase`](https://kerbalspaceprogram.com/api/class_game_database.html) url of the icon to be used.  
 For example, `CommunityTraitIcons/Icons/pilotIcon` corresponds to `GameData/CommunityTraitIcons/Icons/pilotIcon.dds`  
-Icons should be square dimensions in order to avoid distortion, and in grayscale with transparency, so that they can be tinted depending on the color setting. DDS is recommeded, but any file format supported by KSP can be used.
+Icons should be square dimensions in order to avoid distortion, and in grayscale with transparency, so that they can be tinted depending on the color setting. For details on icon requirements and file format, see [here](./Adding-icons-for-custom-crew-types-defined-by-your-mod).

@@ -2,7 +2,9 @@ Icon settings for Community Trait Icons are stored in a simple [config file form
 
 To add support for custom crew specialization types defined by your mod to Community Trait Icons, you will need an icon and color for each specialization.
 
-Icons should be square dimensions in order to avoid distortion, and in grayscale with transparency, so that they can be tinted depending on the color setting.  Image size can vary, but keep in mind that using a high resolution is pointless since the detail will be lost at the sizes that the icons are used.  DDS format is recommeded, but any file format supported by KSP can be used.  It is suggested that you refer to the icons already bundled in Community Trait Icons as an example. 
+Icons should be square dimensions in order to avoid distortion, and in grayscale with transparency, so that they can be tinted depending on the color setting.  Image size can vary, but keep in mind that using a high resolution is pointless since the detail will be lost at the sizes that the icons are used.  It is suggested that you refer to the icons already bundled in Community Trait Icons as an example.
+
+Any texture file format supported by KSP can be used, but it is recommeded to use DDS format *without mipmaps*.  Based on the findings from [here](http://forum.kerbalspaceprogram.com/index.php?showtopic=184264) this will load fastest and is space efficient as it will not contain mipmap data that we don't need.  Whereas using PNG will take longer to load because KSP loading screen will need to convert the format, and also automatically generates mipmaps for it which is extraneous for our needs.
 
 Colors are in [Unity's RGBA format](https://docs.unity3d.com/ScriptReference/Color.html) where each number is between 0 and 1.
 
